@@ -6,9 +6,7 @@ apt-get install node.js dependencies
 
 ```sudo apt-get install -y build-essential openssl libssl-dev pkg-config```
 
-Download and Install Node
-
- * go to the home directory
+Go to the home directory
 
 ```cd ~```
 
@@ -19,19 +17,11 @@ Find nodejs source code from node.js download page (copy link address from the s
 
 Extract the tar
 
+``` tar xvf node-v* (asterix denotes version) ```
 
-
-```tar xvf node-v* (asterix denotes version) ```
-
-
-
-Cd into hte new directory
-
-
+Cd into the new directory
 
 ```cd node-v (replace  with the version number here)```
-
-
 
 Configure
 
@@ -41,7 +31,7 @@ Configure
 Then make (Grab a cup of coffee, and then drink it… this may take a while)
 
 
-```make```
+``` make ```
 
 
 Now that you have made the install actually install it!
