@@ -1,4 +1,3 @@
-# API ROUTES
 
 ### Elastic Search 
 | Method        | Endpoint           | Function  | Summary
