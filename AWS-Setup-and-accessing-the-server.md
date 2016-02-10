@@ -69,7 +69,6 @@ Make the /var/www directory
 Go to that dir
 
 
-
 ```cd /var/www```
 
 
@@ -115,7 +114,7 @@ sudo touch your-app-name.com <- name it your site name and put this into it
 
 
 
-```javascript 
+```
 server {
 
    listen 80;
