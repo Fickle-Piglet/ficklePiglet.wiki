@@ -4,4 +4,4 @@ To enter new data into the database, enter your choice of keywords into podcasts
 
 To run the queries, uncomment lines 23-25 server.js, and run the file. 
 
-```_**WARNING**: This operation make take up to a few hours to a few day to complete due to API rate limit limitations. After the podcast list is compiled after reading through the keywords, it will take up to three minutes per each show to be processed._ ```
+```**_WARNING**: This operation make take up to a few hours to a few day to complete due to API rate limit limitations. After the podcast list is compiled after reading through the keywords, it will take up to three minutes per each show to be processed._ ```
