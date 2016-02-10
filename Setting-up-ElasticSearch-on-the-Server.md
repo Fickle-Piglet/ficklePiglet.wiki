@@ -14,4 +14,4 @@ Extract the tar file
 
 Bin run the elasticsearch server
 
-```./bin/elasticsearch```
+``` ./bin/elasticsearch ```
