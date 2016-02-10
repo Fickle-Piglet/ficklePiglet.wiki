@@ -1,24 +1,23 @@
-1. first update apt-get package lists
+first update apt-get package lists
 
 ```sudo apt-get update```
 
-2. apt-get install node.js dependencies
+apt-get install node.js dependencies
 
 ```sudo apt-get install -y build-essential openssl libssl-dev pkg-config```
 
-3. Download and Install Node
+Download and Install Node
 
--go to the home directory
+ * go to the home directory
 
 ```cd ~```
 
 
-
-4.find nodejs source code from node.js download page (copy link address from the source code button) and download it onto your instance
+Find nodejs source code from node.js download page (copy link address from the source code button) and download it onto your instance
 
 ```wget http://nodejs.org/dist/v0.12.0/node-v0.12.0.tar.gz```
 
-5.extract the tar
+Extract the tar
 
 
 
@@ -26,7 +25,7 @@
 
 
 
-6. cd into hte new directory
+Cd into hte new directory
 
 
 
@@ -34,27 +33,23 @@
 
 
 
-7.configure
+Configure
+
+``` ./configure ```
 
 
-
-```./configure```
-
-
-
-8. then make (Grab a cup of coffee, and then drink it… this may take a while)
+Then make (Grab a cup of coffee, and then drink it… this may take a while)
 
 
 ```make```
 
 
-7.now that you have made the install actually install it!
+Now that you have made the install actually install it!
 
 
+``` sudo make install ```
 
-```sudo make install```
-
-8. delete source code
+Delete source code
 
 
 ```cd ~```
@@ -63,7 +58,7 @@
 ```rm -rf node-v*```
 
 
-9. make the /var/www directory
+Make the /var/www directory
 
 
 
@@ -71,58 +66,50 @@
 
 
 
-10.go to that dir
+Go to that dir
 
 
 
 ```cd /var/www```
 
 
-11.clone your file here from your github repository
+Clone your file here from your github repository
 
 
-12.install express
-
-
+Install express
 
 ```sudo npm install express```
 
-
-
-13.Install pm2 globally so that we can run node processes and do other stuff at the same time
+Install pm2 globally so that we can run node processes and do other stuff at the same time
 
 
 ```sudo npm install pm2 -g```
 
 
 
-14.Go to your server.js and use pm2 to start the server
-
-
+Go to your server.js and use pm2 to start the server
 
 ```pm2 start server.js```
-
-
 
 **other stuff to remember (pm2 stop , pm2 restart , pm2 list, pm2 monit, pm2 info ___)**
 
 
 
-15. install nginx via apt-get
+Install nginx via apt-get
 
 
 ```sudo apt-get install nginx```
 
 
 
-16. navigate to sites-available
+Navigate to sites-available
 
 
 ```cd /etc/nginx/sites-available```
 
 
 
-17.create a new file
+Create a new file
 
 sudo touch your-app-name.com <- name it your site name and put this into it
 
@@ -159,7 +146,7 @@ server {
 ```
 
 
-18.create a symlink between the file and one in sites-enabled
+Create a symlink between the file and one in sites-enabled
 
 
 
@@ -175,7 +162,7 @@ server {
 
 
 
-19.start nginx
+Start nginx
 
 ```sudo service nginx start```
 
