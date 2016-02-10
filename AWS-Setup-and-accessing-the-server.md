@@ -167,4 +167,6 @@ Start nginx
 
 ```sudo service nginx start```
 
+Your Server should now live at the public ip address amazon provides you
+
 
