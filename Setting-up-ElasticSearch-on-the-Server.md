@@ -12,6 +12,10 @@ Extract the tar file
 
 ```tar -xf elasticsearch-0.90.7.tar.gz```
 
+Navigate to elasticsearch at /etc/
+
+```cd /etc```
+
 Bin run the elasticsearch server
 
 ``` ./bin/elasticsearch ```
