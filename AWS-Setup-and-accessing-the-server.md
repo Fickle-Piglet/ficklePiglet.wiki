@@ -1,3 +1,15 @@
+# Create Amazon AWS Instance
+1. Create a new amazon aws ec2 instance (Ubuntu)
+2. Configure security group to allow ssh and http
+3. Generate a new pem key **IMPORTANT: download to a safe place. You need this to access your server**
+
+# Accessing AWS Instance
+
+1. Open the terminal to where your pem key lives
+2. ssh into your server
+```ssh -i YOUR_KEY.pem ubuntu@YOUR_DNS_ADDRESS```
+
+# Setting up Server environment
 first update apt-get package lists
 
 ```sudo apt-get update```
