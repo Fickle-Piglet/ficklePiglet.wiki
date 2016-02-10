@@ -15,3 +15,7 @@ Extract the tar file
 Bin run the elasticsearch server
 
 ``` ./bin/elasticsearch ```
+
+Navigate to the loadPodcastsElastic.js and node run the file
+
+```node loadPodcastsElastic.js```
